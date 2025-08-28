@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../ArrayListProgram/ArrayListProgram.iml" filepath="$PROJECT_DIR$/../ArrayListProgram/ArrayListProgram.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../LinkedListProgram/LinkedListProgram.iml" filepath="$PROJECT_DIR$/../LinkedListProgram/LinkedListProgram.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Listiterator.iml" filepath="$PROJECT_DIR$/Listiterator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../hashmap/hashmap.iml" filepath="$PROJECT_DIR$/../hashmap/hashmap.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../hashset/hashset.iml" filepath="$PROJECT_DIR$/../hashset/hashset.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../ArrayListProgram/patternprogram/patternprogram.iml" filepath="$PROJECT_DIR$/../ArrayListProgram/patternprogram/patternprogram.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../treemap/treemap.iml" filepath="$PROJECT_DIR$/../treemap/treemap.iml" />
+    </modules>
+  </component>
+</project>
