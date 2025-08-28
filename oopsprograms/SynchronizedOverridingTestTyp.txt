@@ -1,0 +1,22 @@
+class SynchronizedOverridingTestType
+{
+ synchronized Object show() throws RuntimeException
+{
+System.out.println(1);
+return null;
+}
+}
+class Xyz extends SynchronizedOverridingTestType
+{
+String show()
+{
+System.out.println(2);
+return null;
+}
+public static void main(String[] args)
+{
+SynchronizedOverridingTestType ob1=new SynchronizedOverridingTestType();
+ob1.show();
+Xyz ob2=new Xyz();
+ob2.show();
+}}
